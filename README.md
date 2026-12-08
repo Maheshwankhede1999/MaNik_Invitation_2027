@@ -8,14 +8,6 @@ A mobile-first, interactive digital wedding invitation built with vanilla HTML, 
 
 ---
 
-## Event Details
-
-* **Haldi Ceremony:** Wednesday, 10 February 2027 — 06:00 PM onwards
-* **The Wedding (Muhurat):** Thursday, 11 February 2027 — 12:30 PM onwards
-* **Venue:** Balaji Lawns, Bhusawal, Maharashtra
-
----
-
 ## Features
 
 * **Interactive Glitter Reveal:** Guests can blow into their device microphone (via Web Audio API) or tap anywhere on the screen to disperse the glitter veil and part the stage curtains.
