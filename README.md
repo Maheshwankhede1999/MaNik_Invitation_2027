@@ -2,7 +2,8 @@
 
 A mobile-first, interactive digital wedding invitation built with vanilla HTML, CSS, and JavaScript, hosted on GitHub Pages.
 
-**Live Invitation:** [https://maheshwankhede1999.github.io/MaNik_Invitation_2027/](https://maheshwankhede1999.github.io/MaNik_Invitation_2027/)
+**Live Invitation Github:** [https://maheshwankhede1999.github.io/MaNik_Invitation_2027/](https://maheshwankhede1999.github.io/MaNik_Invitation_2027/)
+**Live Invitation Netlify:** [https://maheshwankhede1999.github.io/MaNik_Invitation_2027/](https://manik-wedding-invitation.netlify.app/)
 
 ---
 
